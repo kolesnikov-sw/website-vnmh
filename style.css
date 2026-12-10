@@ -1,0 +1,501 @@
+/* Общие стили */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #FAF7F0;
+  color: #292929;
+  font-family: Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+.container {
+  width: 94%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+h1, h2, h3, p {
+  margin-top: 0;
+}
+
+h1 {
+  font-size: 30px;
+  line-height: 1.25;
+}
+
+h2 {
+  color: #24476B;
+  font-size: 22px;
+  line-height: 1.3;
+}
+
+h3 {
+  font-size: 18px;
+  line-height: 1.35;
+}
+
+a {
+  color: #24476B;
+}
+
+a:hover {
+  color: #805B16;
+}
+
+a:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible {
+  outline: 3px solid #24476B;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+.note {
+  color: #666666;
+  font-size: 14px;
+}
+
+/* Шапка: меню слева, логотип в центре, вход справа */
+.site-header {
+  display: flex;
+  gap: 28px;
+  align-items: flex-start;
+  padding: 28px 0 36px;
+}
+
+.side-column {
+  flex: 0 0 210px;
+  min-width: 0;
+}
+
+.menu-title {
+  margin-bottom: 10px;
+  padding: 10px;
+  background: #24476B;
+  color: #FFFDF8;
+  font-weight: bold;
+  text-align: center;
+}
+
+.menu, .categories {
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+.menu a {
+  display: block;
+  padding: 4px 8px;
+}
+
+.menu a[aria-current="page"] {
+  font-weight: bold;
+  background: #EEE7D8;
+}
+
+.brand {
+  flex: 1;
+  min-width: 0;
+  text-align: center;
+}
+
+.logo {
+  width: 220px;
+  margin: 0 auto 10px;
+}
+
+.brand-name {
+  margin-bottom: 6px;
+  color: #916819;
+  font-size: 42px;
+  font-weight: bold;
+  line-height: 1.2;
+}
+
+.slogan {
+  color: #24476B;
+  font-size: 18px;
+}
+
+/* Главная страница */
+.home-columns {
+  display: flex;
+  gap: 28px;
+}
+
+.categories li {
+  margin-bottom: 8px;
+}
+
+.week-book, .review {
+  margin-top: 30px;
+  padding-top: 18px;
+  border-top: 1px solid #C7AD76;
+}
+
+.week-book h2 {
+  color: #805B16;
+}
+
+.week-book h3 {
+  margin-bottom: 4px;
+}
+
+.blog {
+  flex: 1;
+  min-width: 0;
+}
+
+.blog h2 {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.blog h3 {
+  font-size: 26px;
+}
+
+.store-intro {
+  margin-top: 28px;
+}
+
+.selection {
+  margin-top: 40px;
+  padding-top: 24px;
+  border-top: 1px solid #C7AD76;
+}
+
+/* Карточки книг */
+.book-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  align-items: flex-start;
+}
+
+.book-card {
+  flex: 1 1 220px;
+  min-width: 0;
+  padding: 16px;
+  background: #FFFDF8;
+  border: 1px solid #D8CFBE;
+}
+
+.selection .book-card {
+  flex: 1 1 170px;
+}
+
+.book-cover {
+  width: 160px;
+  margin: 0 auto 16px;
+}
+
+.book-card h3, .book-card p {
+  margin-bottom: 8px;
+}
+
+.price {
+  font-weight: bold;
+}
+
+/* Каталог */
+.catalog-layout {
+  display: flex;
+  gap: 28px;
+  align-items: flex-start;
+}
+
+.catalog-content {
+  flex: 1;
+  min-width: 0;
+}
+
+.filters h2 {
+  margin-top: 24px;
+}
+
+.filters h2:first-child {
+  margin-top: 0;
+}
+
+fieldset {
+  min-width: 0;
+  margin: 0 0 20px;
+  padding: 0;
+  border: 0;
+}
+
+legend {
+  margin-bottom: 8px;
+  padding: 0;
+  font-weight: bold;
+}
+
+label {
+  display: block;
+  margin-bottom: 6px;
+}
+
+input, select, textarea, button {
+  font: inherit;
+}
+
+input, select, textarea {
+  width: 100%;
+  max-width: 100%;
+  padding: 8px;
+  margin-bottom: 16px;
+  border: 1px solid #847B69;
+  background: #FFFDF8;
+  color: #292929;
+}
+
+.choice input {
+  width: auto;
+  margin: 0 4px 0 0;
+}
+
+button:disabled {
+  padding: 10px 16px;
+  border: 1px solid #847B69;
+  background: #EEE7D8;
+  color: #555555;
+}
+
+/* Подробные описания и корзина */
+.book-detail, .cart-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 28px;
+  margin-top: 24px;
+  padding: 24px 0;
+  border-top: 1px solid #D8CFBE;
+}
+
+.book-detail .book-cover {
+  flex: 0 0 160px;
+  margin: 0;
+}
+
+.book-detail div, .cart-item div {
+  flex: 1;
+  min-width: 0;
+}
+
+.book-detail p {
+  max-width: 780px;
+}
+
+.cart-cover {
+  width: 90px;
+  flex: 0 0 90px;
+}
+
+.cart-item p {
+  margin-bottom: 6px;
+}
+
+.cart-total {
+  padding-top: 18px;
+  border-top: 2px solid #B58A35;
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.read-later {
+  margin-top: 32px;
+}
+
+/* Контакты и общий подвал */
+.contacts-layout {
+  display: flex;
+  gap: 40px;
+}
+
+.contact-info, .feedback {
+  flex: 1;
+  min-width: 0;
+}
+
+.site-footer {
+  margin-top: 40px;
+  padding: 24px 0;
+  border-top: 1px solid #C7AD76;
+  font-size: 14px;
+}
+
+.site-footer p {
+  margin-bottom: 6px;
+}
+
+/* Для телефонов и небольших экранов */
+@media (max-width: 900px) {
+  .site-header, .home-columns, .catalog-layout, .contacts-layout {
+    flex-direction: column;
+    gap: 24px;
+  }
+
+  .side-column, .brand, .blog, .catalog-content, .contact-info, .feedback {
+    width: 100%;
+    flex-basis: auto;
+  }
+
+  .brand {
+    order: -1;
+  }
+
+  .brand-name {
+    font-size: 32px;
+  }
+
+  .menu {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px 8px;
+  }
+
+  .account {
+    max-width: 340px;
+    align-self: center;
+  }
+
+  .book-detail {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .book-detail .book-cover {
+    flex-basis: auto;
+  }
+
+  .cart-item {
+    gap: 16px;
+  }
+}
+
+/* Элементы второй работы */
+.logo-link {
+  display: block;
+}
+
+button {
+  max-width: 100%;
+  padding: 8px 12px;
+  margin-bottom: 12px;
+  border: 1px solid #24476B;
+  background: #24476B;
+  color: #FFFDF8;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #183754;
+}
+
+button:focus-visible {
+  outline: 3px solid #916819;
+  outline-offset: 2px;
+}
+
+button:disabled {
+  cursor: wait;
+}
+
+.field-error {
+  margin-top: -10px;
+  color: #9C2424;
+  font-size: 14px;
+}
+
+input[aria-invalid="true"], textarea[aria-invalid="true"] {
+  border-color: #9C2424;
+}
+
+.currency {
+  margin-bottom: 24px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid #C7AD76;
+}
+
+.euro-price {
+  color: #24476B;
+}
+
+.form-result {
+  margin-top: 20px;
+}
+
+.form-result p {
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+}
+
+textarea {
+  resize: vertical;
+}
+
+
+/* Аккаунт и сохранённые книги */
+.account-link {
+  display: block;
+  padding: 10px;
+  margin-bottom: 10px;
+  border: 1px solid #24476B;
+  text-align: center;
+  font-weight: bold;
+}
+
+.account p, #profile p {
+  overflow-wrap: anywhere;
+}
+
+.auth-forms {
+  display: flex;
+  gap: 32px;
+  align-items: flex-start;
+}
+
+.auth-forms section {
+  flex: 1;
+  min-width: 0;
+}
+
+.book-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.quantity {
+  width: 90px;
+}
+
+@media (max-width: 900px) {
+  .auth-forms {
+    flex-direction: column;
+  }
+
+  .auth-forms section {
+    width: 100%;
+  }
+}
+
+.read-later .book-card {
+  flex: 0 1 260px;
+}
+
+.read-later button {
+  display: block;
+  margin-top: 12px;
+}
+
+[hidden] {
+  display: none;
+}

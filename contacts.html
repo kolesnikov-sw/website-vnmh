@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Контакты - Александрийка</title>
+  <link rel="icon" type="image/jpeg" href="images/logo.jpg">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header container">
+    <nav class="side-column" aria-label="Основное меню">
+      <p class="menu-title">МЕНЮ</p>
+      <ul class="menu">
+          <li><a href="index.html">Главная</a></li>
+          <li><a href="catalog.html">Каталог</a></li>
+          <li><a href="book.html">Книги</a></li>
+          <li><a href="cart.html">Корзина</a></li>
+          <li><a href="contacts.html" aria-current="page">Контакты</a></li>
+      </ul>
+    </nav>
+    <div class="brand">
+      <a class="logo-link" href="index.html" aria-label="На главную">
+        <img class="logo" src="images/logo.jpg" alt="Лого Александрийки" width="240" height="130">
+      </a>
+      <p class="brand-name">Александрийка</p>
+      <p class="slogan">Мы не сгорим!</p>
+    </div>
+    <div class="account side-column">
+      <a class="account-link guest-link" href="cart.html#login">ВХОД</a>
+      <a class="account-link guest-link" href="cart.html#register">РЕГИСТРАЦИЯ</a>
+      <p id="account-name" hidden></p>
+      <a class="account-link" id="profile-link" href="cart.html#profile" hidden>ЛИЧНЫЙ КАБИНЕТ</a>
+      <button id="logout" type="button" hidden>Выйти</button>
+      <p class="note" id="account-status" role="status"></p>
+    </div>
+  </header>
+  <main class="container">
+    <h1>Контакты</h1>
+    <div class="contacts-layout">
+      <section class="contact-info">
+        <h2>Александрийка</h2>
+        <p class="slogan">Мы не сгорим x2!</p>
+        <p><strong>Наши контактные данные.</strong></p>
+        <p><strong>Адрес:</strong> г. в России ул. где-то в России, д. 1.</p>
+        <p><strong>Телефон:</strong> +7 (000) 000-00-00.</p>
+        <p><strong>Режим работы:</strong> ежедневно, 00:00–23:59, минута обеда.</p>
+      </section>
+      <section class="feedback">
+        <h2>Обратная связь</h2>
+        <p class="note" id="feedback-note">Сообщение сохраняется в базе магазина. Отправка на электронную почту не подключена.</p>
+        <form id="feedback-form" aria-describedby="feedback-note" novalidate>
+          <label for="name">Имя</label>
+          <input id="name" name="name" type="text" autocomplete="name" required minlength="2" maxlength="60" aria-describedby="name-error">
+          <p class="field-error" id="name-error" aria-live="polite"></p>
+          <label for="email">Электронная почта</label>
+          <input id="email" name="email" type="email" autocomplete="email" required maxlength="254" aria-describedby="email-error">
+          <p class="field-error" id="email-error" aria-live="polite"></p>
+          <label for="message">Сообщение</label>
+          <textarea id="message" name="message" rows="6" required minlength="10" maxlength="1000" aria-describedby="message-error"></textarea>
+          <p class="field-error" id="message-error" aria-live="polite"></p>
+          <button type="submit">Отправить сообщение</button>
+        </form>
+        <section class="form-result" id="feedback-result" hidden>
+          <h3>Результат отправки</h3>
+          <p id="feedback-status" role="status"></p>
+          <p id="preview-name"></p>
+          <p id="preview-email"></p>
+          <p id="preview-message"></p>
+        </section>
+        <noscript><p>Для проверки формы включите JavaScript в браузере.</p></noscript>
+      </section>
+    </div>
+  </main>
+  <footer class="site-footer container">
+    <p><strong>Александрийка</strong> - Книжный магазин</p>
+    <p>Контакты: г. Млечный путь, зв. система Солнце, пл. Terra, Телефон: +7 (000) 000-00-00</p>
+    <p>Режим работы: ежедневно, 10:00–18:00</p>
+  </footer>
+</body>
+</html>

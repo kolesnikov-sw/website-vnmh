@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Корзина - Александрийка</title>
+  <link rel="icon" type="image/jpeg" href="images/logo.jpg">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header container">
+    <nav class="side-column" aria-label="Основное меню">
+      <p class="menu-title">МЕНЮ</p>
+      <ul class="menu">
+          <li><a href="index.html">Главная</a></li>
+          <li><a href="catalog.html">Каталог</a></li>
+          <li><a href="book.html">Книги</a></li>
+          <li><a href="cart.html" aria-current="page">Корзина</a></li>
+          <li><a href="contacts.html">Контакты</a></li>
+      </ul>
+    </nav>
+    <div class="brand">
+      <a class="logo-link" href="index.html" aria-label="На главную">
+        <img class="logo" src="images/logo.jpg" alt="Лого Александрийки" width="240" height="130">
+      </a>
+      <p class="brand-name">Александрийка</p>
+      <p class="slogan">Мы не сгорим!</p>
+    </div>
+    <div class="account side-column">
+      <a class="account-link guest-link" href="cart.html#login">ВХОД</a>
+      <a class="account-link guest-link" href="cart.html#register">РЕГИСТРАЦИЯ</a>
+      <p id="account-name" hidden></p>
+      <a class="account-link" id="profile-link" href="cart.html#profile" hidden>ЛИЧНЫЙ КАБИНЕТ</a>
+      <button id="logout" type="button" hidden>Выйти</button>
+      <p class="note" id="account-status" role="status"></p>
+    </div>
+  </header>
+  <main class="container">
+    <h1>Корзина</h1>
+    <p id="personal-status" role="status">Для сохранения книг войдите в аккаунт.</p>
+    <section id="auth-panel">
+      <h2>Аккаунт</h2>
+      <div class="auth-forms">
+        <section id="login">
+          <h3>Вход</h3>
+          <form id="login-form" novalidate>
+            <label for="login-email">Электронная почта</label>
+            <input id="login-email" name="email" type="email" autocomplete="username" required maxlength="254" aria-describedby="login-email-error">
+            <p class="field-error" id="login-email-error" aria-live="polite"></p>
+            <label for="login-password">Пароль</label>
+            <input id="login-password" name="password" type="password" autocomplete="current-password" required maxlength="128" aria-describedby="login-password-error">
+            <p class="field-error" id="login-password-error" aria-live="polite"></p>
+            <button type="submit">Войти</button>
+            <p id="login-status" role="status"></p>
+          </form>
+        </section>
+        <section id="register">
+          <h3>Регистрация</h3>
+          <form id="register-form" novalidate>
+            <label for="register-name">Имя</label>
+            <input id="register-name" name="name" type="text" autocomplete="name" required minlength="2" maxlength="60" aria-describedby="register-name-error">
+            <p class="field-error" id="register-name-error" aria-live="polite"></p>
+            <label for="register-email">Электронная почта</label>
+            <input id="register-email" name="email" type="email" autocomplete="username" required maxlength="254" aria-describedby="register-email-error">
+            <p class="field-error" id="register-email-error" aria-live="polite"></p>
+            <label for="register-password">Пароль (8–128 символов)</label>
+            <input id="register-password" name="password" type="password" autocomplete="new-password" required minlength="8" maxlength="128" aria-describedby="register-password-error">
+            <p class="field-error" id="register-password-error" aria-live="polite"></p>
+            <button type="submit">Зарегистрироваться</button>
+            <p id="register-status" role="status"></p>
+          </form>
+        </section>
+      </div>
+    </section>
+    <div id="profile" hidden>
+      <section>
+        <h2>Личный кабинет</h2>
+        <p id="profile-name"></p>
+        <p id="profile-email"></p>
+      </section>
+      <section>
+        <h2>Книги в корзине</h2>
+        <p id="cart-status" role="status"></p>
+        <div id="cart-list"></div>
+        <p class="cart-total" id="cart-total"></p>
+      </section>
+      <section class="read-later">
+        <h2>Прочитать позже</h2>
+        <p id="later-status" role="status"></p>
+        <div class="book-list" id="later-list"></div>
+      </section>
+    </div>
+    <noscript><p>Для входа и работы с корзиной включите JavaScript.</p></noscript>
+  </main>
+  <footer class="site-footer container">
+    <p><strong>Александрийка</strong> - Книжный магазин</p>
+    <p>Контакты: г. Млечный путь, зв. система Солнце, пл. Terra, Телефон: +7 (000) 000-00-00</p>
+    <p>Режим работы: ежедневно, 10:00–18:00</p>
+  </footer>
+</body>
+</html>
